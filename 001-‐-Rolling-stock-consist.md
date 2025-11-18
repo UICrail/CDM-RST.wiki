@@ -6,7 +6,7 @@
 
 ## Diagram
 
-![diagram](https://raw.githubusercontent.com/UICrail/CDM-RST/diagrams/PNG/cons_001 - Vehicles and Formations.png)
+![diagram](https://raw.githubusercontent.com/UICrail/CDM-RST/diagrams/PNG/cons_001%20-%20Vehicles%20and%20Formations.png)
 
 ## Comments
 
