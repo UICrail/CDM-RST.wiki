@@ -18,7 +18,7 @@ The diagram illustrates a composite pattern (known from UML) which expresses tha
 
 The flattened black hexagon is the GRAPHOL symbol for disjoint unions: hence the set of all rolling stock contains two disjoint subsets, vehicles and formations. A vehicle cannot be a formation, and conversely. A formation X can however contain a single vehicle Y, but X and Y remain distinct objects.
 
-![GRAPHOL diagram](https://github.com/UICrail/CDM-RST/blob/main/diagrams/PNG/cons_001%20-%20Vehicles%20and%20Formations.png)
+![GRAPHOL diagram, formations](https://github.com/UICrail/CDM-RST/blob/main/diagrams/PNG/cons_001%20-%20Vehicles%20and%20Formations.png)
 
 Property "part of formation" is functional (and it inverse "includes Rolling stock" is inverse functional): this means that a piece of rolling stock cannot be part of two formations. For reference, an OWL "functional property" has at most one object.
 
