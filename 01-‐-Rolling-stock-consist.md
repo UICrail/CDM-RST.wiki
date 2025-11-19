@@ -77,7 +77,7 @@ Sequences, vectors, arrays are not part of OWL2 syntax elements. To express orde
 
 The list is invariably closed by an instance of EmptyList, a special class provided by the List ontology. This ensures that the list has actually come to an end.
 
-_Note: given the underlying "Open World Assumption", we do not assume that data are complete, we only accept **positive information telling that it is complete**. Here, the fact that a list element does not point to any next element has no meaning. After all, the next element could simply be unknown and get discovered later. But if the list element points to an "empty list", this positively tells that the list came to an end._
+_Note: given the underlying "Open World Assumption", we do not assume that data are complete, we only accept **positive information telling that it is complete**. Here, the fact that a list element does not point to any next element has no meaning. After all, the next element could simply be unknown and get discovered later. But if the list element points to an "empty list", this positively tells that the list has come to an end._
 
 ## Diagram
 
