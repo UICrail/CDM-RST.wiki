@@ -91,4 +91,10 @@ The bottom of the diagram adds property "front extremity" that designates which 
 
 To know what is at the front of the formation, you can use the property chain (has head rolling stock)_o_(front extremity).
 
+## Comments
+
+Rolling stock orientation is secondary to rolling stock composition: you can express the sequence of rolling stock while ignoring orientation. You can also provide partial orientation information (e.g. expressing which cab of the locomotive is in the front, and nothing else). If you provide full orientation information, the relative positions of extremities (properties "faces extremity" and "coupled to") can be derived.
+
+If, on the other hand, your use case is only about the relative position of two vehicles, these do not need to be part of a formation and you can use the extremities in the second diagram.
+
 
