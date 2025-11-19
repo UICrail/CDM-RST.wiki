@@ -8,4 +8,4 @@ The "Ghost train" is a formation composed of a locomotive  and two rakes of thre
 
 ![illustration: ghost train](https://github.com/UICrail/CDM-RST/blob/main/diagrams/PNG/ex1.png)
 
-The corresponding RDF Rurtle is ex1.ttl and can be found under ontology/examples.
+The corresponding RDF Rurtle is ex1.ttl and can be found under ontology/data.
